@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💕 For You</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffd6e8, #fff0f6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* قلوب طايرة /
+.heart {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: pink;
+  transform: rotate(45deg);
+  animation: float 5s linear infinite;
+}
+.heart::before, .heart::after {
+  content: "";
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: pink;
+  border-radius: 50%;
+}
+.heart::before { top: -7px; }
+.heart::after { left: -7px; }
+
+@keyframes float {
+  0% { transform: translateY(100vh) rotate(45deg); opacity:0;}
+  50% {opacity:1;}
+  100% { transform: translateY(-10vh) rotate(45deg); opacity:0;}
+}
+
+/ الكارد /
+.container {
+  text-align: center;
+  background: rgba(255,255,255,0.7);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+}
+
+/ الدبدوب /
+img {
+  width: 150px;
+  animation: bounce 2s infinite;
+}
+@keyframes bounce {
+  50% { transform: translateY(-10px); }
+}
+
+/ النص /
+h1 {
+  color: #e91e63;
+}
+
+/ الأزرار /
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  margin: 10px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/ AH /
+.yes {
+  background: linear-gradient(45deg, #ff6fa5, #ff9ecb);
+  color: white;
+  border: none;
+}
+
+/ LA /
+.no {
+  border: 2px solid #ff6fa5;
+  background: transparent;
+  color: #ff6fa5;
+  position: relative;
+}
+
+/ الرسالة /
+.message {
+  display: none;
+  margin-top: 20px;
+  font-size: 20px;
+  color: #ff4081;
+}
+</style>
+</head>
+
+<body>
+
+<script>
+/ قلوب */
+for (let i = 0; i < 20; i++) {
+  let h = document.createElement("div");
+  h.className = "heart";
+  h.style.left = Math.random()*100 + "vw";
+  h.style.animationDuration = (3+Math.random()3)+"s";
+  document.body.appendChild(h);
+}
+</script>
+
+<div class="container">
+  <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png">
+
+  <h1>Ayuchaty thabinii I? 💖</h1>
+
+  <div class="buttons">
+    <button class="yes" onclick="showLove()">AH</button>
+    <button class="no" id="noBtn">LA</button>
+  </div>
+
+  <div class="message" id="msg">ANA nhabek BZZEF 💕</div>
+</div>
+
+<script>
+function showLove() {
+  document.getElementById("msg").style.display = "block";
+}
+
+/ زر LA يهرب 😂 */
+let no = document.getElementById("noBtn");
+no.addEventListener("mouseover", () => {
+  no.style.position = "absolute";
+  no.style.left = Math.random()*80 + "vw";
+  no.style.top = Math.random()*80 + "vh";
+});
+</script>
+
+</body>
+</html>
